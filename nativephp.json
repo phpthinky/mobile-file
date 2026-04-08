@@ -12,11 +12,38 @@
             "android": "com.nativephp.file.FileFunctions.Copy",
             "ios": "FileFunctions.Copy",
             "description": "Copy a file from one location to another"
+        },
+        {
+            "name": "File.Save",
+            "android": "com.nativephp.file.FileFunctions.Save",
+            "ios": "FileFunctions.Save",
+            "description": "Save content to a file (text, JSON string, or base64-encoded binary)"
+        },
+        {
+            "name": "File.Read",
+            "android": "com.nativephp.file.FileFunctions.Read",
+            "ios": "FileFunctions.Read",
+            "description": "Read content from a file (text, JSON string, or base64-encoded binary)"
+        },
+        {
+            "name": "File.Backup",
+            "android": "com.nativephp.file.FileFunctions.Backup",
+            "ios": "FileFunctions.Backup",
+            "description": "Write a JSON backup file for later restore (e.g. database export)"
+        },
+        {
+            "name": "File.CheckPermission",
+            "android": "com.nativephp.file.FileFunctions.CheckPermission",
+            "ios": "FileFunctions.CheckPermission",
+            "description": "Check storage read/write permission status"
         }
     ],
     "android": {
         "min_version": 26,
-        "permissions": [],
+        "permissions": [
+            "android.permission.READ_EXTERNAL_STORAGE",
+            "android.permission.WRITE_EXTERNAL_STORAGE"
+        ],
         "dependencies": {
             "implementation": []
         }
